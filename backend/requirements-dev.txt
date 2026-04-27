@@ -23,7 +23,7 @@ tenacity>=8.2.0
 types-freezegun>=1.1.0
 
 # Additional Testing Tools
-pytest-xdist>=3.3.0  # Parallel test execution
+pytest-xdist>=3.8.0  # Parallel test execution
 pytest-timeout>=2.1.0  # Test timeouts
 pytest-mock>=3.11.1  # Mocking utilities
 aiosqlite>=0.19.0  # Async SQLite for testing
