@@ -37,7 +37,7 @@ flake8>=6.0.0  # Linting (deprecated in favor of ruff, kept for compatibility)
 
 # Security scanning
 bandit>=1.7.5  # Security linter
-safety>=2.3.0  # Dependency vulnerability scanner
+safety>=3.7.0  # Dependency vulnerability scanner
 pip-audit>=2.6.0  # Python package security audit
 
 # Pre-commit hooks
