@@ -52,7 +52,7 @@ langsmith>=0.1.0
 structlog>=23.0.0  # Structured logging with JSON support
 
 # Authentication & Security
-python-jose[cryptography]>=3.3.0  # JWT token handling
+python-jose[cryptography]>=3.5.0  # JWT token handling
 passlib[bcrypt]>=1.7.4  # Password hashing with bcrypt
 email-validator>=2.0.0  # Email validation for Pydantic
 
