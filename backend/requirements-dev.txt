@@ -20,7 +20,7 @@ pydantic-settings>=2.0.0
 tenacity>=8.2.0
 
 # Stubs and Type Hints
-types-freezegun>=1.1.0
+types-freezegun>=1.1.10
 
 # Additional Testing Tools
 pytest-xdist>=3.3.0  # Parallel test execution
