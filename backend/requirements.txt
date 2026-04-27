@@ -64,6 +64,6 @@ openai>=1.52.0
 types-PyYAML>=6.0.0
 
 # DeepSite preview (screenshot endpoint) — tarayıcı: `playwright install chromium`
-playwright>=1.42.0
+playwright>=1.58.0
 
 # Development/Testing tools are in requirements-dev.txt
